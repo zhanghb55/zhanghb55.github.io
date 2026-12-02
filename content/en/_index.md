@@ -22,6 +22,9 @@ I am a fourth-year Ph.D. student in Computer Science at [Sun Yat-sen University]
 
 ## Publications
 
+<span class="btn btn-sm btn-outline-dark"><strong>TPDS</strong></span> **Maximizing GPU Utilization for High-Throughput LLM Inference with Pipeline Parallelism** <br>
+**Hongbin Zhang**, Taosheng Wei, Zhenyi Zheng, Jiazhi Jiang, Jiangsu Du, Dan Huang, Zhiguang Chen, and Yutong Lu <br>
+
 **\[OSDI'26\]** **[Efficient LLM Serving on Commodity GPU Clusters with Data-Reduced Cross-Instance Orchestration](https://www.usenix.org/conference/osdi26/presentation/du)** <br>
 Jiangsu Du<sup>#</sup>, **Hongbin Zhang**<sup>#</sup>, Taosheng Wei, Zhenyi Zheng, Jiazhi Jiang, Kaiyi Wu, Zhiguang Chen, and Yutong Lu [\[Code\]](https://github.com/MLSysU/EcoServe) <br>
 
@@ -31,7 +34,7 @@ Jiangsu Du<sup>#</sup>, **Hongbin Zhang**<sup>#</sup>, Taosheng Wei, Zhenyi Zhen
 **\[arXiv\]** \[Under Review\] **[PipeMax: Enhancing Offline LLM Inference on Commodity GPU Servers](https://arxiv.org/abs/2605.02189)** <br>
 **Hongbin Zhang**, Taosheng Wei, Jiazhi Jiang, Hui Yan, Jiangsu Du, and Zhiguang Chen <br>
 
-\[Under Review\] Two additional papers are currently under review. <br>
+\[Under Review\] One additional paper is currently under review. <br>
 
 <sup># Equal contribution.</sup>
 
